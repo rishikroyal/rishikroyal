@@ -43,7 +43,7 @@
 <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone" />
 </p>
  
-## 🏅 Certifications
+## 🏅 Badges
  
 <p align="center">
 <a href="https://www.credly.com/go/WoXcXpRl"><img src="ai-literacy.png" width="160" alt="AI Literacy, IBM SkillsBuild (verify on Credly)" /></a>
