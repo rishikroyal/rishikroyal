@@ -43,6 +43,14 @@
 <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" alt="Pinecone" />
 </p>
  
+## 🏅 Certifications
+ 
+<p align="center">
+<a href="https://www.credly.com/go/WoXcXpRl"><img src="ai-literacy.png" width="160" alt="AI Literacy, IBM SkillsBuild (verify on Credly)" /></a>
+<br/>
+<b>AI Literacy</b> · IBM SkillsBuild · Dec 2026
+</p>
+ 
 ## 👨‍💻 About me
  
 - 🎓 B.Tech CSE (AI), Parul University, 2025
